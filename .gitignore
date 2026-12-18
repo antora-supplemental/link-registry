@@ -17,6 +17,7 @@
 !package.json
 !pnpm-lock.yaml
 !README.adoc
+!CHANGELOG.adoc
 !LICENSE
 !antora-registry.md
 !AGENTS.md
